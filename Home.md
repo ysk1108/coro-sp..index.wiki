@@ -14,3 +14,16 @@
 <h1>コロビーの兄弟</h1>
 <p>コロビーの兄弟はいつもは国の重要な仕事をしている。コロビーの助っ人として参戦する時がある。</p>
 
+<script>
+  (function() {
+    var cx = ‘011748369692229736496:greuwt62jgo’;
+    var gcse = document.createElement('script');
+    gcse.type = ‘text/javascript’;
+    gcse.async = true;
+    gcse.src = (document.location.protocol == ‘https:’ ? ‘https:’ : ‘http:’) +
+        ‘//cse.google.com/cse.js?cx=’ + cx;
+    var s = document.getElementsByTagName('script');
+    s.parentNode.insertBefore(gcse, s);
+  })();
+</script>
+<gcse:search></gcse:search>
