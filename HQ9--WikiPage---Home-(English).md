@@ -18,10 +18,10 @@
 </head>
 
 <body>
-<h1>HQ9+ online interpreter</h1>
+#HQ9+ online interpreter
 <div>version 0.81 <small>2013-08-17: typo fixed</small></div>
 
-<h2>what is this?</h2>
+# what is this?
 <div>
 This is an online implementation of the <a href="http://www.cliff.biffle.org/esoterica/hq9plus.html">HQ9+</a>. This <a href="http://www.esolangs.org/wiki/Esoteric_programming_language">esoteric programming language</a> was developed by <a href="http://www.cliff.biffle.org/">Cliff L. Biffle</a> in 2000-2001.<br>
 The PHP implementation was realized by <a href="http://www.ellsaesser.de">Wolfgang Ells&auml;sser</a><br>
