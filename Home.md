@@ -1,7 +1,7 @@
 ようこそ coro-spへ !
 <p>準備中。。。これは独自で作ったアニメ、コロ物語のホームページです</p>
 ## 最新情報
-### 途中からコロ星世界物語に名前が変わります。ご了承ください。
+### 途中からコロ星世界物語に名前が変わります。ご了承ください。話の時系列も注意！逃走中が開催！
 <h1>最新のアニメ</h1>
 <a href="https://scratch.mit.edu/projects/72990242/#player">コロ物語3-１２へジャンプ</a>
   <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/41115714/" frameborder="0" allowfullscreen></iframe>
